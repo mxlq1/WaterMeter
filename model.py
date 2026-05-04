@@ -36,6 +36,11 @@ class DetectorModel:
             return full, short
 
         res = results[0]
+
+        os.makedirs('image_folders/archive', exist_ok=True)
+        res.save_to_img('image_folders/archive')
+        os.remove(filepath)
+
         merged = merge_bboxes(res)
         counter_name, counter_value = self._extract_name_and_value(merged)
 

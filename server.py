@@ -150,10 +150,6 @@ def upload_image():
                 },
             )
 
-            os.makedirs('image_folders/archive', exist_ok=True)
-            dst = os.path.join('image_folders/archive', saved_filename)
-            shutil.move(filepath, dst)
-
         except Exception as e:
             record_id = save_result_to_db(
                 processed_date=processed_date,
