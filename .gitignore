@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.so
+.Python
+env/
+venv/
+.env
+
+# Database
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Flask
+instance/
+.docker
+
+# Logs
+*.log
+
+# Battery
+Battery/battery photos
+
+# Photos
+image_folders/archive
