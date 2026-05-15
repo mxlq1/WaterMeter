@@ -43,5 +43,6 @@ def send_photo_to_server(image_path, server_url="http://192.168.1.34:5000/upload
 
 
 if __name__ == "__main__":
-    test_image_path = "counters/c2-2.jpg"
+    # test_image_path = "counters/c2-2.jpg"
+    test_image_path = "capture.jpg"
     send_photo_to_server(test_image_path)
